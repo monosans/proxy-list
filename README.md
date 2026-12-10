@@ -87,3 +87,4 @@ The proxy lists are available under the [MIT License](LICENSE).
 The `asn` and `geolocation` fields of the JSON files are GeoLite Data created by MaxMind, available from <https://www.maxmind.com>. They are licensed under the [Creative Commons Attribution-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-sa/4.0/), as the [GeoLite End User License Agreement](https://www.maxmind.com/en/geolite2/eula) provides. If you reuse them, credit MaxMind and share them under the same license.
 
 _This product includes GeoLite Data created by MaxMind, available from <https://www.maxmind.com>._
+http://66.252.54.34:80
